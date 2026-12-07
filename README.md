@@ -1,5 +1,4 @@
-This code helps rearrange blocks from one place to another place using X-Y posistions. It uses Hungarian Algorithm to minimise the manhattan distance that eventually lead to achieve task in minimum movement distance. 
-Result of this code have been sucessfully used in a project
+This code helps rearrange blocks from one place to another place using X-Y positions. It uses the Hungarian Algorithm to minimize the Manhattan distance, which eventually leads to achieving the task with minimum movement distance. The results of this code have been successfully used in a project
 
 Problem statement: We have already placed X number of blocks(say 80) of A, B, C mass at X no. of locations. Now the project requirement has changed(project size increased); now we have added Y total blocks(say 250) at Y positions of A, B, C, D, E mass. In the new design, some blocks are to be undisturbed, some blocks are to be moved to different locations matching their mass, and some new blocks are to be added. The block that are to be moved, we must ensure to minimize their movement distance. New blocks must be added to all the remaining locations and at the positions of blocks that are moved as well. We have all the data in Excel files. We have old UTM coordinates, old block mass, new block coordinates, new block mass. 
 
